@@ -4,7 +4,7 @@
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_g6psu"]
 
-[node name="Node2D" type="Node2D" unique_id=224059804]
+[node name="Game" type="Node2D" unique_id=224059804]
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1511890505]
 

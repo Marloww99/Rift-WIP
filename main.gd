@@ -1,19 +1,14 @@
 extends Node2D
 
 var notes = [
-	[2 ,1],
-	[3, 2],
-	[4, 3],
-	[5, 4],
-	[6, 5],
-	[2 ,1],
-	[3, 2],
-	[4, 3],
-	[5, 4],
-	[6, 5]
+	[2, 7],
+	[3, 8],
+	[4, 9],
+	[5, 10]
 ]
 
-var score :=0
+var score := 0
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -46,13 +41,14 @@ func _draw() -> void:
 	var judge_start = Vector2(200, 620)
 	var judge_end = Vector2(100 * 4 + 200, 620)
 	draw_line(judge_start, judge_end, Color.WHITE)
+	draw_string(ThemeDB.fallback_font, Vector2(60, 60), "Score: " + str(score))
 
 	for i in 4:
 		for note in notes[i]:
 			var y = 620 + 100 * ($Conductor.beat - note)
 			var start = Vector2(100 * i + 200, y)
 			var end = Vector2(100 * (i+1) + 200, y)
-			draw_line(start, end, Color.WHITE, 5)
+			draw_line(start, end, Color.RED, 5)
 
 
 func _unhandled_key_input(event: InputEvent) -> void:
@@ -74,10 +70,5 @@ func _handle_lane_press(lane: int) -> void:
 	var note = lane_notes[0]
 
 	if abs($Conductor.beat - note) < 0.5:
-		lane_notes.pop_front()
-	
-
-	
-	if abs($Conductor.beat - note) < 0.5:
-		score +=1
+		score += 1
 		lane_notes.pop_front()

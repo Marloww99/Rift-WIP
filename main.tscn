@@ -4,10 +4,11 @@
 [ext_resource type="Script" uid="uid://c2hlykt8hcnq7" path="res://conductor.gd" id="1_ig7tw"]
 [ext_resource type="AudioStream" uid="uid://dr26im3vxvxbb" path="res://16-Bit Beat Em All _Clement Panchout.wav" id="2_h2yge"]
 
-[node name="Main" type="Node2D" unique_id=1460983038]
+[node name="Main" type="Node2D" unique_id=132995337]
 script = ExtResource("1_0xm2m")
 
-[node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=362715848]
+[node name="Conductor" type="AudioStreamPlayer" parent="." unique_id=1402661801]
 stream = ExtResource("2_h2yge")
+autoplay = true
 script = ExtResource("1_ig7tw")
-bpm = 168
+bpm = 162

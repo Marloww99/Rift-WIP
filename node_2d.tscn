@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://c6x8x3lftijgl"]
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 [ext_resource type="Script" uid="uid://bfkmsxn4mnwfj" path="res://main.gd" id="1_0e48y"]
 [ext_resource type="AudioStream" uid="uid://dr26im3vxvxbb" path="res://16-Bit Beat Em All _Clement Panchout.wav" id="2_epypp"]
 
@@ -10,6 +11,8 @@
 stream = ExtResource("2_epypp")
 script = ExtResource("1_0e48y")
 =======
+=======
+>>>>>>> parent of b4b8425 (Removed platformer add rhythm skeleton)
 [ext_resource type="PackedScene" uid="uid://ft5t1ka1lmm0" path="res://player.tscn" id="1_wtcfe"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_g6psu"]
@@ -25,4 +28,7 @@ shape = SubResource("WorldBoundaryShape2D_g6psu")
 position = Vector2(5, -104)
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=286580780]
+<<<<<<< HEAD
+>>>>>>> parent of b4b8425 (Removed platformer add rhythm skeleton)
+=======
 >>>>>>> parent of b4b8425 (Removed platformer add rhythm skeleton)

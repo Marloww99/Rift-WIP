@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Rift WIP"
-run/main_scene="uid://dwrl2tc1veese"
+run/main_scene="uid://c6x8x3lftijgl"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://b84wip8fopvt"
 
 [display]
 
